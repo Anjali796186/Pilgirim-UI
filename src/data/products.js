@@ -1,0 +1,127 @@
+export const products = [
+  {
+    id: "1",
+    name: "5% Niacinamide Hydra Glow Gel Sunscreen",
+    description: "Hydrated Glow Advanced Sun Protection",
+    size: "50ml",
+    price: 495,
+    oldPrice: 599,
+    rating: 4.7,
+    badge: "NEW LAUNCH",
+    category: "Skincare",
+    image: require("../../assets/images/skincare.jpg"),
+  },
+
+  {
+    id: "2",
+    name: "5% Vitamin C Brightening Serum",
+    description: "Protects from Sun Damage & Tanning",
+    size: "50ml",
+    price: 495,
+    oldPrice: 650,
+    rating: 4.8,
+    badge: "OFFER BESTSELLER",
+    category: "Skincare",
+    image: require("../../assets/images/skincare.jpg"),
+  },
+
+  {
+    id: "3",
+    name: "Korean Tinted Sunscreen SPF 50+",
+    description: "Lightweight tinted sun protection",
+    size: "50ml",
+    price: 495,
+    oldPrice: 599,
+    rating: 4.6,
+    category: "Skincare",
+    image: require("../../assets/images/skincare.jpg"),
+  },
+
+  {
+    id: "4",
+    name: "Korean Hydra Glow Moisturizer",
+    description: "Hydrating moisturizer for glowing skin",
+    size: "100g",
+    price: 449,
+    oldPrice: 599,
+    rating: 4.7,
+    category: "Skincare",
+    image: require("../../assets/images/skincare.jpg"),
+  },
+
+  // Haircare products
+  {
+    id: "5",
+    name: "Hair Growth Shampoo",
+    description: "Strengthens and nourishes your hair",
+    size: "250ml",
+    price: 399,
+    oldPrice: 499,
+    rating: 4.6,
+    badge: "BESTSELLER",
+    category: "Haircare",
+    image: require("../../assets/images/haircare.jpg"),
+  },
+
+  {
+    id: "6",
+    name: "Hair Repair Serum",
+    description: "Smooth and shiny hair serum",
+    size: "100ml",
+    price: 349,
+    oldPrice: 449,
+    rating: 4.5,
+    category: "Haircare",
+    image: require("../../assets/images/haircare.jpg"),
+  },
+
+  // Makeup products
+  {
+    id: "7",
+    name: "Matte Lipstick",
+    description: "Long lasting matte lipstick",
+    size: "4g",
+    price: 299,
+    oldPrice: 399,
+    rating: 4.7,
+    category: "Makeup",
+    image: require("../../assets/images/makeup.jpg"),
+  },
+
+  {
+    id: "8",
+    name: "Glow Makeup Foundation",
+    description: "Lightweight natural finish foundation",
+    size: "30ml",
+    price: 599,
+    oldPrice: 699,
+    rating: 4.6,
+    category: "Makeup",
+    image: require("../../assets/images/makeup.jpg"),
+  },
+
+  // Body Care
+  {
+    id: "9",
+    name: "Body Lotion",
+    description: "Deep hydration for soft skin",
+    size: "200ml",
+    price: 299,
+    oldPrice: 399,
+    rating: 4.5,
+    category: "Body Care",
+    image: require("../../assets/images/bodycare.jpg"),
+  },
+
+  {
+    id: "10",
+    name: "Body Scrub",
+    description: "Gentle exfoliating body scrub",
+    size: "150g",
+    price: 349,
+    oldPrice: 449,
+    rating: 4.6,
+    category: "Body Care",
+    image: require("../../assets/images/bodycare.jpg"),
+  },
+];
